@@ -371,10 +371,6 @@
 			 < 1209600 >,
 			 < 1305600 >,
 			 < 1363200 >;
-
-		/* kiwi: boot at the stock top clocks; overclock is opt-in */
-		kiwi,boot-max-0 = <1497600>;
-		kiwi,boot-max-4 = <1209600>;
 	};
 
 	cpu-pmu {
